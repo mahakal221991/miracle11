@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miracle11.net.in/sitemap.xml

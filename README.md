@@ -1,0 +1,1 @@
+Upload all files at repository root. Deploy as a static site. Set custom domain miracle11.net.in and submit sitemap.xml. Contact email is not configured. Buttons lead to internal information, not an unverified referral. Review privacy policy before adding tracking. No live deployment was tested.
